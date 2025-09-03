@@ -106,7 +106,6 @@
       text-align: center;
       white-space: nowrap;
       overflow: hidden;
-      
     }
     @keyframes blink { 50% { border-color: transparent } }
 
@@ -186,8 +185,9 @@
       </div>
 
       <div class="cta mt-6">
-        <a class="btn" id="contactBtn"><i class="fas fa-envelope"></i> CONTACT</a>
         <a class="btn" id="aboutBtn"><i class="fas fa-info-circle"></i> ABOUT</a>
+        <a class="btn" id="contactBtn"><i class="fas fa-envelope"></i> CONTACT</a>
+        <a class="btn" href="Blog/index.html" target="_blank"><i class="fas fa-blog"></i> BLOG</a>
       </div>
 
       <p class="note">We're preparing something extraordinary — stay tuned.</p>
@@ -244,7 +244,9 @@
         if (forward) {
           el.textContent = text.substring(0, i++);
           if (i > text.length) {
-            forward = false;
+            forward
+
+ = false;
             setTimeout(type, 1200);
             return;
           }

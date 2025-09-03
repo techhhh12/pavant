@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+   <link rel="icon" type="image/png" href="C:\Users\baps\Desktop\comming dev\fevicon4.png" sizes="32x32">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>What is Cyber Security & Cyber Crime? India’s Digital Threats & India Cyber Shield</title>
+  <meta name="description" content="Discover what cyber security and cyber crime mean for India. Learn about rising cyber threats and how India Cyber Shield protects our digital future with advanced solutions, practical tips, and awareness." />
+  <meta name="keywords" content="Cyber Security India, Cyber Crime India, Cyber Attacks India, India Cyber Shield, Cyber Security Solutions India, Protect from Cyber Crime" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --neon: #00ff33;
+    }
+
+    /* Reset and base */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: #0b0b0b;
+      color: #d4f8d4;
+      font-family: 'Source Sans Pro', sans-serif;
+      line-height: 1.65;
+      letter-spacing: 0.02em;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+     .container {
+     max-height: 100vh;  /* viewport height ka max */
+     overflow-y: auto;   /* agar content zyada hua to scroll dikhe */
+    /* optional styling */
+    padding: 20px;
+    border: 1px solid red;
+}
+    .glitch {
+      font-size: 2.6rem;
+      text-align: center;
+      letter-spacing: 0.12em;
+      position: relative;
+      display: inline-block;
+      margin: 10px auto 6px;
+      color: var(--neon);
+      text-shadow: 0 0 8px var(--neon), 0 0 16px rgba(0,255,51,0.6);
+    }
+    @media(min-width:768px){ .glitch{font-size:3.2rem} }
+
+    .glitch[data-text]::before,
+    .glitch[data-text]::after {
+      content: attr(data-text);
+      position: absolute; inset: 0;
+    }
+    .glitch[data-text]::before {
+      transform: translateX(2px);
+      text-shadow: -2px 0 #ff0044;
+      clip-path: inset(12% 0 60% 0);
+      opacity: 0.85;
+      animation: gl1 2.4s infinite linear;
+    }
+    .glitch[data-text]::after {
+      transform: translateX(-2px);
+      text-shadow: -2px 0 #1e90ff;
+      clip-path: inset(70% 0 6% 0);
+      opacity: 0.85;
+      animation: gl2 2.2s infinite linear;
+    }
+    @keyframes gl1 {
+      0%{transform:translate(2px,0)}
+      50%{transform:translate(-4px,2px)}
+      100%{transform:translate(2px,0)}
+    }
+    @keyframes gl2 {
+      0%{transform:translate(-2px,0)}
+      50%{transform:translate(3px,-2px)}
+      100%{transform:translate(-2px,0)}
+    }
+
+    body {
+      max-width: 920px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 25px;
+      box-sizing: border-box;
+      flex: 1 0 auto;
+    }
+
+    main {
+      flex-grow: 1;
+    }
+
+    h1, h2 {
+      font-family: 'Roboto Mono', monospace;
+      color: var(--neon);
+      text-shadow: 0 0 10px var(--neon);
+      margin-top: 1rem;
+      margin-bottom: 0.5rem;
+      transition: color 0.3s ease;
+      cursor: default;
+    }
+
+    h1:hover, h2:hover {
+      color: #32ff7e;
+      text-shadow: 0 0 15px #32ff7e;
+    }
+
+    p {
+      font-size: 1.25rem;
+      color: #cde7cd;
+      margin-bottom: 1.4rem;
+    }
+
+    ul {
+      padding-left: 25px;
+      color: #b6d7a8;
+      margin-bottom: 1.7rem;
+      list-style-type: none;
+    }
+
+    ul li {
+      margin-bottom: 14px;
+      font-weight: 500;
+      line-height: 1.5;
+      font-size: 1.15rem;
+      position: relative;
+    }
+
+    ul li::before {
+      content: "▹";
+      color: var(--neon);
+      position: absolute;
+      left: -20px;
+      top: 4px;
+      font-weight: bold;
+      font-size: 1.3rem;
+    }
+
+    a {
+      color: var(--neon);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover, a:focus {
+      text-decoration: underline;
+      color: #32ff7e;
+      outline: none;
+    }
+
+    .terminal-box {
+      background: #111;
+      border-left: 6px solid var(--neon);
+      padding: 20px 25px;
+      font-family: 'Roboto Mono', monospace;
+      font-size: 1.15rem;
+      color: var(--neon);
+      margin: 35px 0;
+      border-radius: 8px;
+      user-select: none;
+      box-shadow: 0 0 18px var(--neon);
+      line-height: 1.6;
+      font-weight: 700;
+    }
+
+    img {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 20px 0;
+      border-radius: 10px;
+      cursor: default;
+      object-fit: cover;
+      transition: none;
+    }
+
+    .banner-image {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 10px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    .highlight-box {
+      background: #162016;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 0 15px #0f5a0f;
+      margin: 30px 0;
+      font-style: italic;
+      color: #a8d8a8;
+      border-left: 5px solid #32ff7e;
+      font-size: 1.2rem;
+      line-height: 1.5;
+    }
+
+    footer {
+      padding: 20px 10px;
+      text-align: center;
+      background-color: #111;
+      border-top: 2px solid var(--neon);
+      font-family: 'Roboto Mono', monospace;
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: var(--neon);
+      user-select: none;
+      position: sticky;
+      width: 100%;
+      max-width: 920px;
+      margin-left: auto;
+      margin-right: auto;
+      box-sizing: border-box;
+      z-index: 10;
+    }
+
+    footer a {
+      color: var(--neon);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    footer a:hover,
+    footer a:focus {
+      text-decoration: underline;
+      color: #32ff7e;
+      outline: none;
+    }
+
+    footer span.infinity-sign {
+      color: var(--neon);
+      font-size: 1.5em;
+      margin-left: 4px;
+      user-select: none;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 15px;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+      p, ul li {
+        font-size: 1.1rem;
+      }
+      .banner-image {
+        height: auto;
+      }
+      .terminal-box {
+        font-size: 1.1rem;
+      }
+      footer {
+        font-size: 1rem;
+        padding: 15px 10px;
+      }
+    }
+
+    /* Floating hacking box styles */
+    #floating-hacking-box {
+      position: fixed;
+      background: rgba(0, 255, 51, 0.15);
+      border: 2px solid rgba(0, 255, 51, 0.3);
+      padding: 12px 20px;
+      font-family: 'Roboto Mono', monospace;
+      font-size: 1.2rem;
+      color: var(--neon);
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 255, 51, 0.4);
+      user-select: none;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.6s ease-in-out;
+      z-index: 9999;
+      min-width: 180px;
+      text-align: center;
+      font-weight: 700;
+    }
+    #floating-hacking-box.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="glitch" data-text="INDIA CYBER SHIELD">INDIA CYBER SHIELD</h1>
+
+  <main>
+    <h1>🛡️ What is Cyber Security & Cyber Crime?</h1>
+
+    <section>
+      <p>India's digital revolution is powering the nation forward, but with it comes a growing risk — <strong>cyber crime</strong>. Cyber security, the shield protecting our online world, has become essential to safeguard individuals, businesses, and governments.</p>
+      <p><strong>Cyber security</strong> is the practice of defending computers, networks, and data from unauthorized attacks. Meanwhile, <strong>cyber crime</strong> involves illegal activities carried out using technology, such as hacking, phishing scams, ransomware, and identity theft.</p>
+      <img src="C:\Users\baps\Desktop\comming dev\Blog\img\first.jpg" alt="Illustration representing Cyber Security and Cyber Crime in India" class="banner-image" />
+    </section>
+
+    <section>
+      <h2>Why Cyber Crime is a Growing Concern for India</h2>
+      <p>With over 900 million internet users and expanding digital services, India has become a prime target for cybercriminals. The consequences are severe:</p>
+      <ul>
+        <li><strong>Massive Financial Losses:</strong> Online frauds and scams steal millions from unsuspecting victims.</li>
+        <li><strong>Data Breaches:</strong> Sensitive information of citizens and companies is exposed, risking privacy and reputation.</li>
+        <li><strong>Service Disruptions:</strong> Ransomware attacks on hospitals, banks, and government departments can halt critical services.</li>
+        <li><strong>Threats to National Security:</strong> Cyber espionage threatens India’s sensitive government data and infrastructure.</li>
+        <li><strong>Psychological & Social Impact:</strong> Loss of trust in digital systems affects society's confidence in technology.</li>
+      </ul>
+      <div class="terminal-box" role="note" aria-live="polite">
+        According to <a href="https://cert-in.org.in" target="_blank" rel="noopener noreferrer">CERT-In</a>, India saw a staggering 25% increase in cyber incidents in 2024, highlighting the urgent need for robust cyber defense.
+      </div>
+    </section>
+
+    <section>
+      <h2>Common Cyber Attacks Affecting India Today</h2>
+      <ul>
+        <li><strong>Phishing Scams:</strong> Fraudulent emails and messages are used to deceive users into revealing passwords, bank details, or other sensitive information. Always verify the source before clicking any link.</li>
+        <li><strong>Ransomware:</strong> Malicious software that encrypts files and demands payment to restore access. This can paralyze businesses, hospitals, and government services.</li>
+        <li><strong>Social Engineering:</strong> Manipulative tactics aimed at tricking individuals into giving away confidential information or access credentials.</li>
+        <li><strong>Malware & Spyware:</strong> Harmful programs designed to steal data, monitor activities, or damage devices silently.</li>
+        <li><strong>Distributed Denial of Service (DDoS):</strong> Overloading websites or networks with traffic to cause service outages, affecting businesses and users.</li>
+        <li><strong>Credential Stuffing:</strong> Attackers use stolen username-password combinations to gain unauthorized access to accounts.</li>
+        <li><strong>Zero-Day Exploits:</strong> Cybercriminals take advantage of unknown software vulnerabilities before they are patched.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>India Cyber Shield: Our Commitment to Building Cyber Security Awareness</h2>
+      <p>We are just starting our journey, and our goal is to raise awareness about cyber security. Educating people about cyber fraud and cyber crime is our primary focus.</p>
+
+      <div class="highlight-box" aria-label="Mission statement">
+        “Our mission is to build a secure digital India by combining technology, education, and proactive defense strategies.” 
+      </div>
+
+      <img src="C:\Users\baps\Desktop\comming dev\Blog\img\second.webp" alt="Team members of India Cyber Shield working together" />
+    </section>
+
+    <section>
+      <h2>Practical Tips to Protect Yourself from Cyber Crime</h2>
+      <p>Protecting yourself online is vital in today's digital world. Follow these practical steps to strengthen your security and reduce the risk of cyber attacks:</p>
+      <ul>
+        <li><strong>Create strong, unique passwords:</strong> Use a combination of letters, numbers, and symbols. Avoid using easily guessable information like birthdays or names.</li>
+        <li><strong>Enable two-factor authentication (2FA):</strong> Add an extra layer of security to your accounts by requiring a second form of verification.</li>
+        <li><strong>Be cautious with emails and messages:</strong> Do not click on suspicious links or download attachments from unknown sources. Verify requests for personal or financial information.</li>
+        <li><strong>Keep your software updated:</strong> Regularly update your operating system, browsers, and apps to fix security vulnerabilities.</li>
+        <li><strong>Use trusted antivirus and firewall solutions:</strong> Protect your devices from malware and unauthorized access.</li>
+        <li><strong>Stay informed:</strong> Follow reliable cyber security news to keep up with emerging threats and best practices.</li>
+      </ul>
+
+      <div class="terminal-box" role="note" aria-live="polite">
+        Never share OTPs, passwords, or any personal details with anyone. Legitimate organizations will never ask you for such information.
+      </div>
+    </section>
+
+    <section>
+      <h2>Final Thoughts</h2>
+      <p>Cyber security and cyber crime pose significant challenges to India’s digital progress. Through awareness, vigilance, and collaboration with cybersecurity experts, we can protect our digital future and build a safer India for all.</p>
+      <p>Learn more about protecting yourself and your organization by visiting <a href="https://indiacybershield.com" target="_blank" rel="noopener noreferrer">India Cyber Shield</a>.</p>
+    </section>
+  </main>
+
+  <!-- Floating hacking words box -->
+  <div id="floating-hacking-box" aria-live="polite" aria-atomic="true" role="status" aria-label="Cyber security keywords"></div>
+
+  <footer>
+    <a href="https://indiacybershield.com/" target="_blank" rel="noopener noreferrer">
+      © 2025 INDIA CYBER SHIELD || All rights reserved ∞
+    </a>
+  </footer>
+
+  <script>
+      // Floating hacking words box code
+    const words = [
+      "Cyber", "Hacking", "Cyber Blog",
+      "Cyber Security", "Digital Threats",
+      "Cyber Crime", "Online Safety",
+      "Phishing", "Ransomware", "Data Breach"
+    ];
+
+    const box = document.getElementById('floating-hacking-box');
+    let index = 0;
+
+    function getRandomPosition() {
+      const maxX = window.innerWidth - box.offsetWidth - 20;
+      const maxY = window.innerHeight - box.offsetHeight - 20;
+      const x = Math.random() * maxX;
+      const y = Math.random() * maxY;
+      return { x, y };
+    }
+
+    function showFloatingBox() {
+      const { x, y } = getRandomPosition();
+      box.style.left = `${x}px`;
+      box.style.top = `${y}px`;
+      box.textContent = words[index];
+      box.classList.add('show');
+
+      setTimeout(() => {
+        box.classList.remove('show');
+      }, 2000);
+
+      index = (index + 1) % words.length;
+    }
+
+    window.addEventListener("load", () => {
+      setTimeout(() => {
+        showFloatingBox();
+        setInterval(showFloatingBox, 30000);
+      }, 3000);
+    });
+
+    // Toast notification function
+    function showToast(message) {
+      // Create toast div
+      let toast = document.createElement('div');
+      toast.textContent = message;
+      toast.style.position = 'fixed';
+      toast.style.bottom = '20px';
+      toast.style.left = '50%';
+      toast.style.transform = 'translateX(-50%)';
+      toast.style.background = 'rgba(0, 255, 51, 0.9)';
+      toast.style.color = '#000';
+      toast.style.padding = '10px 20px';
+      toast.style.borderRadius = '8px';
+      toast.style.fontFamily = "'Roboto Mono', monospace";
+      toast.style.fontWeight = '700';
+      toast.style.zIndex = '10000';
+      toast.style.boxShadow = '0 0 15px #00ff33';
+      toast.style.userSelect = 'none';
+      toast.style.opacity = '1';
+      toast.style.transition = 'opacity 0.5s ease';
+
+      document.body.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        setTimeout(() => {
+          toast.remove();
+        }, 500);
+      }, 2000);
+    }
+
+    // Disable right-click, F12, Ctrl+Shift+I/J/C, Ctrl+U/S
+    document.addEventListener("contextmenu", e => { 
+      e.preventDefault(); 
+      showToast("⚠️ Right Click Disabled"); 
+    });
+
+    document.addEventListener("keydown", e => {
+      if (e.ctrlKey && e.shiftKey && (e.key === "I" || e.key === "J" || e.key === "C")) {
+        e.preventDefault(); 
+        showToast("⚠️ DevTools Disabled");
+      }
+      if (e.ctrlKey && (e.key === "u" || e.key === "s")) {
+        e.preventDefault(); 
+        showToast("⚠️ This action is disabled");
+      }
+      if (e.key === "F12" || e.keyCode == 123) {
+        e.preventDefault(); 
+        showToast("⚠️ DevTools Disabled");
+      }   
+    });  </script>
+</body>
+</html>
